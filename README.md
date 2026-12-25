@@ -17,3 +17,9 @@ A conservative space discretisation gives a system $\dot p_h=A_h p_h$. Its evolu
 A direct solution still inherits discretisation, truncation, boundary, time integration and iterative solver errors. Compare candidate methods using independently refined references, mass and positivity, marginal and moment error, distributional discrepancy, lobe/tail behaviour, cost and memory. For full-density Bayesian data assimilation, use the forecast as the prior and normalise the observation likelihood times that density; no Gaussian state closure is implied.
 
 References: Chang and Cooper (1970), [fitted-flux scheme](https://doi.org/10.1016/0021-9991(70)90001-X); SciPy, [exponential action](https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.linalg.expm_multiply.html). This is a proposed research direction, not a new numerical experiment, method qualification, gate adjudication or assertion that a classical method dominates on all problems. All existing evidence, solver code and neural-operator implementation remain unchanged.
+
+## Mathematical textbook introduction
+
+[Read the mathematical introduction (PDF)](docs/Textbook-Introduction.pdf) · [LaTeX source](docs/Textbook-Introduction.tex).
+
+The companion develops the mathematical foundations, worked examples, figures, implementation changes and limitations.
